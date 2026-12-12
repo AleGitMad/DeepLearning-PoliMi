@@ -1,0 +1,2 @@
+# Artificial Neural Networks and Deep Learning - Competitions' notebooks
+This repo contains the notebooks used to experiment during the PoliMi AN2DL university competition. The subfolder "Consegna" contains the final notebooks used to train and evaluate the winning model of the competition.
